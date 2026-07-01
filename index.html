@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Natureza</title>
+</head>
+<body>
+    <header>
+        <div class="imagens-site">
+            <figure class="banner-site">
+                <img src="img\Imagem_banner.jpg" alt="Natureza">
+            </figure>
+            <figure class="logo-site">
+                <img src="img\logo.png" alt="logo">
+            </figure>
+        </div>
+        <nav class="menu-site">
+            <div class="menu">
+                <a href="#" class="menu-link">Inicio</a>
+                <a href="#" class="menu-link">Sobre</a>
+                <a href="#" class="menu-link">Contato</a>
+                <a href="#" class="menu-link">Curiosidades</a>
+            </div>
+        </nav>
+    </header>
+    <div class="centro">
+        <main>
+            <section class="cards-natureza">
+                <div class="card">
+
+                    <h2>Card 1</h2>
+                    <img src="img\imagemcard1.jpg" alt="Card 1">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet.</p>
+                </div>
+                <div class="card">
+                    <h2>Card 2</h2>
+                    <img src="img\imagemcard2.avif" alt="Card 2">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet.</p>
+                </div>
+                <div class="card">
+                    <h2>Card 3</h2>
+                    <img src="img\imagemcard3.jpg" alt="Card 3">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet.</p>
+                </div>
+                <div class="card">
+                    <h2>Card 4</h2>
+                    <img src="img\imagemcard4.jpg" alt="Card 4">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet.</p>
+                </div>
+            
+            </section>
+
+        </main>
+        <aside> 
+            <div class="curiosidades">
+                <h2 class="titulo-curiosidade">Curiosidade 1 </h2>
+                <p  class="texto-curiosidade">  A Amazônia produz chuva para grande parte da América do Sul A Floresta Amazônica libera enormes quantidades de vapor d'água para a atmosfera, ajudando a formar chuvas que abastecem diversas regiões do continente. </p>
+                <h2 class="titulo-curiosidade">Curiosidade 2</h2>
+                <p  class="texto-curiosidade">  As árvores se comunicam Pesquisas mostram que algumas árvores conseguem trocar nutrientes e sinais químicos através de redes subterrâneas de fungos, ajudando outras plantas a sobreviver. </p>
+            </div>
+        </aside>
+    </div>
+
+
+    <section class="contato">
+        <h2>Entre em Contato</h2>
+
+            <form action="#" method="post">
+
+                <label for="nome">Nome Completo:</label>
+                <input   type="text"  id="nome" name="nome"placeholder="Digite seu nome completo" required>
+            
+
+                <label for="cpf">CPF:</label>
+                <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" title="Digite o CPF no formato 000.000.000-00">
+            
+                <label for="nascimento">Data de Nascimento:</label>
+                <input type="date" id="nascimento" name="nascimento">
+            
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+            
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999" pattern="\(\d{2}\)\s\d{5}-\d{4}" title="Digite o telefone no formato (00) 00000-0000">
+            
+                <label for="assunto">Assunto:</label>
+                <select id="assunto" name="assunto">
+                    <option value="">Selecione um assunto</option>
+                    <option value="duvida">Dúvida</option>
+                    <option value="sugestao">Sugestão</option>
+                    <option value="elogio">Elogio</option>
+                    <option value="denuncia">Denúncia Ambiental</option>
+                    <option value="outro">Outro</option>
+                </select>
+            
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+            
+                <div class="termos">
+                    <input type="checkbox" id="aceite" name="aceite" required>
+                    <label for="aceite">
+                        Li e aceito os termos de uso.
+                    </label>
+                </div>
+
+                <button type="submit">Enviar Mensagem</ button>
+
+        </form>
+</section>
+
+</body>
+</html>
